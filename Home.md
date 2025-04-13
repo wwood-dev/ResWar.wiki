@@ -25,12 +25,16 @@ Alongside them exist ancient alien civilizations, neutral factions, and mercenar
 ## ⚔️ Factions
 
 ### 1️⃣ Red Federation 🔴
+![Red Federation](https://reswar.io/media/images/icon/faction/RedStar.png)  
 - **Origin:** Founded by revolutionaries and scientists who left Mars in search of a better society.  
 - **Ideology:** Scientific communism, equality, collective control over resources.  
 - **Military Strategy:** Massive fleets, overwhelming numbers, drones and automated systems.  
 - **Technology:** Genetic engineering, self-evolving AI, energy weapons.  
 - **Main Enemies:** Astromine Corporation, corporate cartels.  
 - **Representative:** Commissar Vira
+![Red Federation](https://reswar.io/media/images/avatar/RedFederation/default.png?v=23)  
+
+RedStar.png
 
 ### 2️⃣ Astromine Corporation 🏢
 - **Origin:** An alliance of Earth-based corporations, megacities, and old dynasties.  
