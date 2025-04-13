@@ -25,14 +25,14 @@ Alongside them exist ancient alien civilizations, neutral factions, and mercenar
 ## ⚔️ Factions
 
 ### 1️⃣ Red Federation 🔴
-![Red Federation](https://reswar.io/media/images/icon/faction/RedStar.png)  
+![Red Federation](https://reswar.io/media/images/icon/faction/RedStar.png?v=24)  
 - **Origin:** Founded by revolutionaries and scientists who left Mars in search of a better society.  
 - **Ideology:** Scientific communism, equality, collective control over resources.  
 - **Military Strategy:** Massive fleets, overwhelming numbers, drones and automated systems.  
 - **Technology:** Genetic engineering, self-evolving AI, energy weapons.  
 - **Main Enemies:** Astromine Corporation, corporate cartels.  
 - **Representative:** Commissar Vira
-![Red Federation](https://reswar.io/media/images/avatar/RedFederation/default.png?v=23)  
+![Red Federation](https://reswar.io/media/images/avatar/RedFederation/default.png?v=24)  
 
 RedStar.png
 
@@ -109,73 +109,73 @@ RedStar.png
 ## 👽 Alien Races of ResourceWars
 
 ### 🤖 Xanthari  
-![Xanthari](https://reswar.io/media/images/alien/Xanthari.png?v=23)  
+![Xanthari](https://reswar.io/media/images/alien/Xanthari.png?v=24)  
 - A mechanized race that abandoned all biological forms.  
 - Governed by a collective AI consciousness.  
 - View organic life as inferior and flawed.
 
 ### 🦎 Zur’Shak  
-![Zur’Shak](https://reswar.io/media/images/alien/ZurShak.png?v=23)  
+![Zur’Shak](https://reswar.io/media/images/alien/ZurShak.png?v=24)  
 - Lizard-like nomads from desert planets.  
 - Travel across systems, trading rare and exotic goods.  
 - Exceptional survivors, hunters, and scouts.
 
 ### 🦑 Kra’Xar  
-![Kra’Xar](https://reswar.io/media/images/alien/KraXar.png?v=23)  
+![Kra’Xar](https://reswar.io/media/images/alien/KraXar.png?v=24)  
 - Deep-sea dwellers with tentacled bodies covered in bioluminescent patterns.  
 - Their tech is based on organic matter and aquatic environments.  
 - Communicate through telepathic pulses.
 
 ### 🐵 Urmorians  
-![Urmorians](https://reswar.io/media/images/alien/Urmorians.png?v=23)  
+![Urmorians](https://reswar.io/media/images/alien/Urmorians.png?v=24)  
 - Agile, monkey-like beings known for cunning and dexterity.  
 - Skilled engineers, smugglers, and traders.  
 - Act as galactic adventurers, easily adapting to new cultures.
 
 ### 🐜 Trixids  
-![Trixids](https://reswar.io/media/images/alien/Trixids.png?v=23)  
+![Trixids](https://reswar.io/media/images/alien/Trixids.png?v=24)  
 - Insectoid beings with a hive-mind consciousness.  
 - Their hives are biomechanical living ships.  
 - Divided into castes: workers, warriors, queens.
 
 ### 🦏 Garroks  
-![Garroks](https://reswar.io/media/images/alien/Garroks.png?v=23)  
+![Garroks](https://reswar.io/media/images/alien/Garroks.png?v=24)  
 - Massive, armored beings with shell-like plating.  
 - Incredibly strong and resilient, their ships are nearly indestructible.  
 - Known for patience, wisdom, and strategic brilliance.
 
 ### 🦊 Ki’Laari  
-![Ki’Laari](https://reswar.io/media/images/alien/KiLaari.png?v=23)  
+![Ki’Laari](https://reswar.io/media/images/alien/KiLaari.png?v=24)  
 - Fox-like aliens with enhanced hearing and night vision.  
 - Masters of espionage, infiltration, and sabotage.  
 - Love art, music, and performance, making them expert disguisers.
 
 ### 💀 Shi’Raan  
-![Shi’Raan](https://reswar.io/media/images/alien/ShiRaan.png?v=23)  
+![Shi’Raan](https://reswar.io/media/images/alien/ShiRaan.png?v=24)  
 - Shadowy humanoids that blend with darkness.  
 - Possess cloaking tech and perception-bending abilities.  
 - Feared saboteurs and assassins in intergalactic wars.
 
 ### 🦠 Morphids  
-![Morphids](https://reswar.io/media/images/alien/Morphids.png?v=23)  
+![Morphids](https://reswar.io/media/images/alien/Morphids.png?v=24)  
 - Shapeshifting biomasses that adapt to any environment.  
 - No fixed anatomy; can become semi-solid or liquid.  
 - Feared for their ability to mimic other beings.
 
 ### 👾 Vor’Zath  
-![Vor’Zath](https://reswar.io/media/images/alien/VorZath.png?v=23)  
+![Vor’Zath](https://reswar.io/media/images/alien/VorZath.png?v=24)  
 - Ancient cyborg race, part-organic, part-mechanical.  
 - Bodies recycle scrap into new forms and weapons.  
 - Travel in massive nomadic space caravans.
 
 ### 🦜 Shak’Vori  
-![Shak’Vori](https://reswar.io/media/images/alien/ShakVori.png?v=23)  
+![Shak’Vori](https://reswar.io/media/images/alien/ShakVori.png?v=24)  
 - Avian humanoids living in aerial mega-flocks.  
 - Culture revolves around aerial duels and flight dominance.  
 - Defeated warriors must serve their victors.
 
 ### 🔥 Fen’Ragi  
-![Fen’Ragi](https://reswar.io/media/images/alien/FenRagi.png?v=23)  
+![Fen’Ragi](https://reswar.io/media/images/alien/FenRagi.png?v=24)  
 - Energy-based lifeforms emitting intense heat.  
 - Their ships are bio-organisms that generate power.  
 - Nomadic and spiritual, they worship the stars.
