@@ -37,28 +37,34 @@ Alongside them exist ancient alien civilizations, neutral factions, and mercenar
 RedStar.png
 
 ### 2️⃣ Astromine Corporation 🏢
+![Red Federation](https://reswar.io/media/images/icon/faction/AstroMine.png?v=24)  
 - **Origin:** An alliance of Earth-based corporations, megacities, and old dynasties.  
 - **Ideology:** Resource control, order, protection of private property.  
 - **Military Strategy:** High-tech ships, mercenary armies, mobile fleets.  
 - **Technology:** Blockchain control systems, implants, cybernetic troops.  
 - **Main Enemies:** Red Federation, criminal syndicates.  
 - **Representative:** Director Null
+![Red Federation](https://reswar.io/media/images/avatar/AstroMine/default.png?v=24)  
 
 ### 3️⃣ Coalition of Free Worlds 🏴
+![Red Federation](https://reswar.io/media/images/icon/faction/FreeWorld.png?v=24)  
 - **Origin:** Independent colonies who broke free from major powers.  
 - **Ideology:** Autonomy, free trade, minimal interference.  
 - **Military Strategy:** Guerrilla warfare, mercenary squads, stealth tech.  
 - **Technology:** Biotechnology, cloaking fields, mobile stations.  
 - **Main Enemies:** Astromine, pirate clans.  
 - **Representative:** Captain Rhea
+![Red Federation](https://reswar.io/media/images/avatar/FreeCoalition/default.png?v=24)  
 
 ### 4️⃣ Pirate Clans & Mercenaries ☠️
+![Red Federation](https://reswar.io/media/images/icon/faction/pirates.png?v=24)  
 - **Origin:** Remnants of old armies, exiles, criminals, and outcasts.  
 - **Ideology:** Self-profit, shadow economy domination.  
 - **Military Strategy:** Fast strikes, ship hijacking, terror tactics.  
 - **Technology:** Captured ships, black market weapons, biomechanics.  
 - **Main Enemies:** All major factions.  
 - **Representative:** SkullJack
+![Red Federation](https://reswar.io/media/images/avatar/PirateBay/default.png?v=24)  
 
 ---
 
